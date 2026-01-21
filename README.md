@@ -1,5 +1,5 @@
 # 🎭 ShadowPlay — Hand-Controlled Shadow Puppet Theater
-# 🎭 影戏 · 手势控制皮影剧场
+# 🎭 皮影戏 · 手势控制皮影剧场
 
 An interactive shadow-puppet experience controlled by your hands. 
 
