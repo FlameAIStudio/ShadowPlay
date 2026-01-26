@@ -128,17 +128,41 @@ All processing runs locally in your browser.
 
 ---
 
-## 👤 About the Author
-## 👤 关于作者
+## 👤 About the Author | 作者
 
-Created by **Flame (FlameAIStudio)** 
+**Flame (FlameAIStudio)**
 
-Independent product developer & traditional culture enthusiast.
+🏷️ **Global Indie Dev | AI Explorer | Traditional Culture Enthusiast | ENTP**
+✍️ **Dev Logs | Growth Insights | AI Experiments | Daily Inspiration**
 
-I build web products, visual experiments, and open-source projects exploring how modern technology can reinterpret traditional structures and ritual experiences.
+🏷️ **出海开发者｜AI探索者｜传统文化爱好者｜ENTP**
+✍️ **开发实录｜增长复盘｜AI实验｜日常灵感**
 
-- GitHub: https://github.com/FlameAIStudio 
-- Website: https://www.flameai.net/
+- [![GitHub](https://img.shields.io/badge/GitHub-FlameAIStudio-181717?logo=github&logoColor=white)](https://github.com/FlameAIStudio)
+- [![Website](https://img.shields.io/badge/Website-flameai.net-4285F4?logo=google-chrome&logoColor=white)](https://www.flameai.net/)
+- [![Xiaohongshu](https://img.shields.io/badge/小红书-福雷姆_Flame-FF2442?logo=xiaohongshu&logoColor=white)](https://xhslink.com/m/4hpU0mLDqkm)
+- [![Douyin](https://img.shields.io/badge/抖音-flameai-000000?logo=tiktok&logoColor=white)](https://v.douyin.com/wdahg7Imp6M/)
+
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./assets/wechat_qr.jpg" width="200" />
+      <br />
+      公众号
+    </td>
+    <td align="center">
+      <img src="./assets/douyin_qr.jpg" width="200" />
+      <br />
+      抖音
+    </td>
+    <td align="center">
+      <img src="./assets/xiaohongshu_qr.jpg" width="200" />
+      <br />
+      小红书
+    </td>
+  </tr>
+</table>
 
 ---
 
