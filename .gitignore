@@ -61,3 +61,6 @@ $RECYCLE.BIN/
 # Build outputs (if you add build tools later)
 dist/
 build/
+
+# Marketing
+marketing/
