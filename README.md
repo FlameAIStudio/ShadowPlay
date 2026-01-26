@@ -11,6 +11,8 @@ This project uses computer vision to turn real-world gestures into a digital sha
 
 本项目使用计算机视觉技术，将真实世界的手势转化为数字皮影戏——灵感源自传统皮影艺术，用现代网页技术重新演绎。
 
+### [🚀 Live Demo Used (在线体验)](https://FlameAIStudio.github.io/ShadowPlay/)
+
 ![Preview](./ShadowPlay-Preview.gif)
 
 ---
